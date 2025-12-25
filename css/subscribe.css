@@ -1,0 +1,23 @@
+.subscribe {
+  padding: 80px 40px;
+  background: #f9f9f9;
+}
+
+.subscribe__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.subscribe__title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.subscribe__subtitle {
+  color: #4F5665;
+}

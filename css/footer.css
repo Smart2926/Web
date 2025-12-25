@@ -1,0 +1,24 @@
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 40px;
+  background: #fff;
+  border-top: 1px solid #ddd;
+}
+
+.footer__copy {
+  color: #4F5665;
+}
+
+.footer__social img {
+  width: 75px;
+  margin-left: 10px;
+}
+
+.footer__logo_img {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

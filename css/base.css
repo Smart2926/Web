@@ -1,0 +1,56 @@
+/* === BASE === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Rubik', sans-serif;
+  color: #0B132A;
+  background-color: #fff;
+  line-height: 1.6;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Buttons */
+.button {
+  padding: 10px 25px;
+  border-radius: 50px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button--signin {
+  background: transparent;
+  color: #0B132A;
+}
+
+.button--signup {
+  background: #F53838;
+  color: #fff;
+}
+
+.button--primary {
+  background: #F53838;
+  color: #fff;
+  margin-top: 20px;
+}
+
+.button--subscribe {
+  background: #F53838;
+  color: #fff;
+  padding: 12px 30px;
+}
+
+.button {
+  text-decoration: none;
+}

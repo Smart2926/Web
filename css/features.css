@@ -1,0 +1,31 @@
+.features {
+  padding: 80px 40px;
+  background: #f9f9f9;
+}
+
+.features__container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.features__title {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.features__text {
+  color: #4F5665;
+  margin-bottom: 20px;
+}
+
+.features__list {
+  list-style: none;
+}
+
+.features__list li {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
