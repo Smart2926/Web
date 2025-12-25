@@ -1,0 +1,19 @@
+.formAlert {
+    margin-top: 24px;
+    padding: 12px 16px;
+    border-radius: 6px;
+    background: #fee2e2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+    font-size: 14px;
+  }
+  
+  .formAlert strong {
+    display: block;
+    margin-bottom: 4px;
+  }
+  
+  .formAlert ul {
+    margin: 4px 0 0;
+    padding-left: 18px;
+  }

@@ -1,0 +1,11 @@
+.itemcard{ height:100%; display:flex; flex-direction:column; border-radius:14px; border:1px solid var(--border); background:#fff; padding:12px; position:relative; }
+.itemcard__img img{ width:100%; height:auto; border:1px solid var(--border); border-radius:8px; background:#f2f4f8; }
+.itemcard__body{ display:flex; flex-direction:column; gap:6px; margin-top:10px; flex:1; }
+.itemcard__title{ font-size:20px; margin:0; }
+.itemcard__author{ color:var(--muted); font-size:13px; margin-top:-2px; margin-bottom:6px; }
+.itemcard__blurb{ color:var(--muted); font-size:14px; line-height:1.45; margin:6px 0 0; }
+.itemcard__footer{ margin-top:auto; display:flex; flex-direction:column; align-items:flex-start; gap:8px; padding-top:10px; border-top:1px solid var(--border); }
+.itemcard__priceRow{ display:flex; align-items:center; gap:6px; }
+.itemcard__priceLabel{ font-weight:700; }
+.itemcard__price{ color:#1f2937; }
+.itemcard__cta{ align-self:stretch; text-align:center; padding:8px 0; }

@@ -1,0 +1,2 @@
+.logo{ font-weight:800; font-size:18px; display:flex; align-items:center; gap:8px; }
+.logo__dot{ width:10px; height:10px; border-radius:50%; background:var(--brand); display:inline-block; }

@@ -1,0 +1,68 @@
+/* src/components/Header/Header.css */
+
+.header {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.header__bar {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* If you don't have a global .container, this will help */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.header__spacer {
+  flex: 1;
+}
+
+/* Sign out button */
+.header__signout {
+  appearance: none;
+  border: 1px solid #ef4444;
+  background: transparent;
+  color: #ef4444;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.05s ease;
+}
+
+.header__signout:hover {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.header__signout:active {
+  transform: translateY(1px);
+}
+
+.header__signout:focus {
+  outline: 2px solid rgba(239, 68, 68, 0.35);
+  outline-offset: 2px;
+}
+
+/* Optional: make header a bit nicer on very small screens */
+@media (max-width: 520px) {
+  .header__bar {
+    height: auto;
+    padding: 12px 0;
+    flex-wrap: wrap;
+    row-gap: 10px;
+  }
+
+  .header__signout {
+    width: 100%;
+  }
+}
