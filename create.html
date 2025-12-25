@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Book</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Add a New Book</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="create.html">Add Book</a>
+    </nav>
+  </header>
+
+  <main>
+    <form id="bookForm">
+      <label>Title: <input type="text" id="title" required></label>
+      <label>Author: <input type="text" id="author" required></label>
+      <label>Genre: <input type="text" id="genre" required></label>
+      <label>Year: <input type="number" id="year" min="0" required></label>
+      <label>Pages: <input type="number" id="pages" min="1" required></label>
+      <label>Rating: <input type="number" id="rating" step="0.1" min="0" max="5" required></label>
+      <label>Price ($): <input type="number" id="price" step="0.01" min="0" required></label>
+      <label>Image URL: <input type="url" id="image" placeholder="https://..."></label>
+      <button type="submit">Add Book</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 Book Library Project</p>
+  </footer>
+
+  <script src="create.js"></script>
+</body>
+</html>
