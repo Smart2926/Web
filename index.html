@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books View Page</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Book Collection</h1>
+  </header>
+
+  <section class="controls">
+    <input type="text" id="searchInput" placeholder="Search by title, author, or genre...">
+
+    <select id="sortSelect">
+      <option value="title">Sort by Title</option>
+      <option value="price">Sort by Price</option>
+      <option value="pages">Sort by Pages</option>
+      <option value="year">Sort by Year</option>
+      <option value="rating">Sort by Rating</option>
+    </select>
+
+    <div class="totals">
+      <p>Total Books: <span id="totalBooks"></span></p>
+      <p>Total Price: $<span id="totalPrice"></span></p>
+      <p>Displayed Books: <span id="shownBooks"></span></p>
+      <p>Displayed Price: $<span id="shownPrice"></span></p>
+    </div>
+  </section>
+
+  <main id="booksContainer" class="books-container"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>
