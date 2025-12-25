@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "1984",
+    "author": "George Orwell",
+    "genre": "classic",
+    "format": "paper",
+    "price": 12.5,
+    "blurb": "A dystopian classic about surveillance, truth, and the battle for freedom.",
+    "image": "/images/books/1984.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "genre": "sci-fi",
+    "format": "hard",
+    "price": 15.99,
+    "blurb": "Epic science fiction saga of spice, power, prophecy, and desert planets.",
+    "image": "/images/books/Dune.jpg"
+  },
+  {
+    "id": 3,
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "genre": "fantasy",
+    "format": "paper",
+    "price": 9.99,
+    "blurb": "A timeless adventure that begins in a cozy hobbit-hole and ends with a dragon.",
+    "image": "/images/books/The Hobbit.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genre": "classic",
+    "format": "ebook",
+    "price": 6.5,
+    "blurb": "Wit, romance, and social commentary in a beloved 19th-century novel.",
+    "image": "/images/books/Pride and prejustice.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "genre": "sci-fi",
+    "format": "audio",
+    "price": 18.0,
+    "blurb": "A lone astronaut wakes up on a mission to save humanity.",
+    "image": "/images/books/Project Hail Mary.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "genre": "classic",
+    "format": "paper",
+    "price": 10.0,
+    "blurb": "A warm, heartfelt story of family, love, and growing up.",
+    "image": "/images/books/Little women.jpg"
+  }
+]
