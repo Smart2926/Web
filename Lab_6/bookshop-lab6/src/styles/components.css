@@ -1,0 +1,5 @@
+.logo{display:flex;align-items:center;gap:10px;font-weight:800}
+.logo__dot{width:10px;height:10px;border-radius:50%;background:var(--brand)}
+.card__title{font-weight:700;margin:0 0 6px}
+.card__meta{color:var(--muted);font-size:14px}
+.book-cover{border-radius:12px;overflow:hidden}
