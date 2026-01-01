@@ -1,0 +1,6 @@
+.hero{ display:grid; grid-template-columns:1.1fr .9fr; gap:24px; align-items:center; padding:32px 0; }
+.hero__img img{ border:1px solid var(--border); border-radius:8px; }
+.hero__text h1{ font-size:36px; line-height:1.15; margin:0 0 10px; }
+.hero__text p{ color:var(--muted); margin:0 0 14px; }
+.hero__cta{ display:flex; gap:12px; }
+@media (max-width:880px){ .hero{ grid-template-columns:1fr; } }
