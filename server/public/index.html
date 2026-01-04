@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Library</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+<h1>Book Library</h1>
+<nav>
+<a href="index.html" class="active">Home</a>
+<a href="create.html">Add Book</a>
+</nav>
+</header>
+<main>
+<section class="controls">
+<input type="text" id="searchInput" placeholder="Search by title or author...">
+<select id="sortSelect">
+<option value="">Sort by...</option>
+<option value="title">Title</option>
+<option value="author">Author</option>
+<option value="year">Year</option>
+<option value="price">Price</option>
+<option value="rating">Rating</option>
+</select>
+</section>
+<section id="bookList" class="book-list"></section>
+</main>
+<footer>
+<p>© 2025 Book Library Project</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

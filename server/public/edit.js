@@ -1,0 +1,5 @@
+const form = document.getElementById("editForm");
+const id = localStorage.getItem("editId");
+async function fetchBook(){ const res = await fetch("/api/books"); const books = await res.json(); const book = books.find(b=>b.id==id); if(!book){ alert("Book not found"); window.location.href="index.html"; return;} form.title.value=book.title; form.author.value=book.author; form.genre.value=book.genre; form.year.value=book.year; form.pages.value=book.pages; form.rating.value=book.rating; form.price.value=book.price; form.image.value=book.image; }
+form.addEventListener("submit", async e=>{ e.preventDefault(); const updatedBook={ title: form.title.value.trim(), author: form.author.value.trim(), genre: form.genre.value.trim(), year:+form.year.value, pages:+form.pages.value, rating:+form.rating.value, price:+form.price.value, image: form.image.value.trim() }; await fetch(`/api/books/${id}`, { method:"PUT", headers:{"Content-Type":"application/json"}, body: JSON.stringify(updatedBook) }); alert("Book updated successfully!"); window.location.href="index.html"; });
+fetchBook();
